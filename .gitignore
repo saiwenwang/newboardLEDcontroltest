@@ -1,0 +1,20 @@
+# Build artifacts
+build/
+
+# Qt Creator machine-specific settings
+CMakeLists.txt.user
+CMakeLists.txt.user.*
+
+# In-source generated files
+moc_*.cpp
+moc_*.h
+ui_*.h
+qrc_*.cpp
+*.autosave
+
+# Compiled objects and binaries
+*.obj
+*.o
+*.a
+*.exe
+*.dll
